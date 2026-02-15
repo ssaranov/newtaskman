@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConsoleAppServer/ConsoleAppServer.csproj" Id="6a5c9ab1-9bc0-4163-9972-e4f55df6b6ff" />
+  <Project Path="WindowsFormsAppClinet/WindowsFormsAppClinet.csproj" Id="75737b8b-31f9-43f0-8c3d-be9f7cc47f54" />
+</Solution>
